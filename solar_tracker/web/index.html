@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESP32 Solar Tracker</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>☀️ Solar Tracker</h1>
+            <p class="subtitle">Real-time Light Intensity Monitoring</p>
+        </header>
+
+        <div class="status-bar">
+            <div class="status-item">
+                <span class="status-dot"></span>
+                <span>Connected</span>
+            </div>
+            <div class="status-item">
+                <span id="timestamp">--:--:--</span>
+            </div>
+        </div>
+
+        <div class="sensor-grid" id="sensorGrid">
+            <!-- Sensor cards will be dynamically generated -->
+        </div>
+
+        <footer>
+            <p>ESP32 Solar Tracker System | Refreshes every 500ms</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

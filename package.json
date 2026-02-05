@@ -1,0 +1,12 @@
+{
+    "name": "yug-projects",
+    "version": "1.0.0",
+    "description": "YUG Arduino Projects",
+    "scripts": {
+        "dev": "cd solar_tracker/web && npm run dev",
+        "start": "cd solar_tracker/web && npm start"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC"
+}
